@@ -191,7 +191,7 @@ June 2003
 
 ### Books
 
-1. Wang, W., **Akcaoglu, M.**, Rosenberg, J. M., & Kellogg, S. (2027). *Computational Analysis of Educational Data: A Field Guide Using R* (1st ed.). Chapman & Hall/CRC. <https://doi.org/10.1201/9781003372349> Open version: <https://data-edu.github.io/computational-social-science-cookbook/>
+1. Wang, W., **Akcaoglu, M.**, Rosenberg, J. M., & Kellogg, S. (2027). *Computational Analysis of Educational Data: A Field Guide Using R* (1st ed.). Chapman & Hall/CRC. [Publisher's page](https://www.routledge.com/Computational-Analysis-of-Educational-Data-A-Field-Guide-Using-R/Wang-Akcaoglu-Rosenberg-Kellogg/p/book/9781032436760). Open version: <https://data-edu.github.io/computational-social-science-cookbook/>
 
 ### Peer-reviewed Book Chapters
 
@@ -468,6 +468,9 @@ Aug 2003–June 2008
 :   Search Committee, Educational Leadership Program
 
 ### Professional Service
+
+2020
+:   Georgia Professional Standards Commission, Instructional Technology Program Task Force – Member
 
 2015–2022
 :   Technology Coordinator, Scholarly Consortium for Innovative Psychology in Education (SCIPIE)
